@@ -1,4 +1,4 @@
-As a user I want a board to play.
-Place the ships on the board.
-Be able to attack.
-Be able see the feedback(miss or hit or sunk).
+1.As a user I want a board to play.
+2.Place the ships on the board.
+3.Be able to attack.
+4.Be able see the feedback(miss or hit or sunk).
